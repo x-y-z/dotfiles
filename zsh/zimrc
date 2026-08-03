@@ -22,6 +22,7 @@ zmodule fzf
 # <-- Normally new modules should be added here. Check each module documentation
 # for any caveats.
 
+zmodule https://github.com/agkozak/zsh-z
 #
 # Prompt
 #
