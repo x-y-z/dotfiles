@@ -1,0 +1,76 @@
+# Migrated from iTerm2 Default profile. Original Ghostty config was empty.
+# Font: iTerm2 HackNFM-Regular 14 = Hack Nerd Font Mono, 14 points.
+font-family = Hack Nerd Font Mono
+font-size = 14
+
+# Colors copied from iTerm2.
+background = #000000
+foreground = #ffffff
+selection-background = #b5d5ff
+selection-foreground = #000000
+cursor-color = #ffffff
+cursor-text = #000000
+bold-color = #ffffff
+palette = 0=#000000
+palette = 1=#cc0000
+palette = 2=#4e9a06
+palette = 3=#c4a000
+palette = 4=#3465a4
+palette = 5=#75507b
+palette = 6=#06989a
+palette = 7=#d3d7cf
+palette = 8=#555753
+palette = 9=#ef2929
+palette = 10=#8ae234
+palette = 11=#fce94f
+palette = 12=#729fcf
+palette = 13=#ad7fa8
+palette = 14=#34e2e2
+palette = 15=#eeeeec
+
+background-opacity = 1
+background-blur = false
+cursor-style = block
+cursor-style-blink = false
+
+# iTerm2: left Option sends Esc+, right Option uses normal macOS input.
+macos-option-as-alt = left
+
+# Match iTerm2 terminal compatibility, including tmux and SSH hosts.
+term = xterm-256color
+
+window-width = 80
+window-height = 25
+scrollbar = never
+# iTerm2 uses unlimited scrollback; memory use can grow with output.
+scrollback-limit-bytes = unlimited
+scrollback-limit-lines = unlimited
+confirm-close-surface = false
+quit-after-last-window-closed = false
+mouse-reporting = true
+clipboard-read = allow
+clipboard-write = allow
+bell-features = system,no-audio,attention,title,no-border
+
+# iTerm2 global keyboard mappings. Ctrl+Tab uses tab order in Ghostty.
+keybind = ctrl+tab=next_tab
+keybind = ctrl+shift+tab=previous_tab
+keybind = super+alt+right=next_tab
+keybind = super+alt+left=previous_tab
+keybind = super+alt+shift+right=move_tab:1
+keybind = super+alt+shift+left=move_tab:-1
+keybind = super+end=scroll_to_bottom
+keybind = super+home=scroll_to_top
+keybind = super+page_up=scroll_page_up
+keybind = super+page_down=scroll_page_down
+keybind = super+alt+down=scroll_page_lines:-1
+keybind = super+alt+up=scroll_page_lines:1
+
+# Copy selected text to the macOS clipboard.
+copy-on-select = clipboard
+
+# Match iTerm2 double-click word selection (word characters: /-+\~_.).
+selection-word-chars = " \t!\"#$%&'()*,:;<=>?@[]^`{|}"
+
+# Integrate the tabs into a compact macOS title bar.
+macos-titlebar-style = tabs
