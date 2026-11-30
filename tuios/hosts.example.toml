@@ -1,0 +1,6 @@
+# Copy to config.d/hosts.toml and fill in your machines.
+# config.d/*.toml is read automatically and is git-ignored.
+# `tuios hosts add NAME ADDR` writes here too, once this file exists.
+
+[hosts.buildbox]
+addr = "buildbox"          # ssh host, user@host, or a Tailscale name

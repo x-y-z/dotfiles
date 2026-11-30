@@ -1,0 +1,105 @@
+# tuios, set up to behave like tmux. Hosts live in config.d/hosts.toml (see hosts.example.toml).
+# An empty list unbinds a key and hands it back to the program in the pane.
+
+[startup]
+tiled = true
+daemon = true
+start_in_terminal_mode = true
+
+[appearance]
+scrollback_lines = 100000
+dockbar_position = "top"
+motion = "none"
+zoom_borderless = true
+dock_workspace_tab_format = "{index}:{name}"
+dock_workspace_label_max = 0
+calm = false
+
+[appearance.sidebar]
+enabled = false
+
+[keybindings]
+leader_key = "ctrl+a"
+preset = "tmux"
+# Like tmux `bind -r`: only these repeat, so a letter typed after ctrl+a h/j/k/l reaches the shell.
+repeat = [
+  "resize_pane_left_5", "resize_pane_down_5", "resize_pane_up_5", "resize_pane_right_5",
+  "prev_workspace", "next_workspace",
+]
+
+[keybindings.global]
+command_palette = []
+launcher = []
+
+[keybindings.terminal_mode]
+terminal_focus_left = []
+terminal_focus_right = []
+terminal_focus_up = []
+terminal_focus_down = []
+terminal_next_window = []
+terminal_prev_window = []
+pick_path = []
+terminal_exit_mode = []
+
+[keybindings.prefix_mode]
+terminal_focus_left = ["h"]
+terminal_focus_right = ["l"]
+terminal_focus_down = ["j"]
+terminal_focus_up = ["k"]
+split_vertical = ["|"]
+# Listed twice on purpose: a value equal to the tuios default lets the tmux preset add `"` back.
+split_horizontal = ["-", "-"]
+prev_workspace = ["p", "ctrl+h"]
+next_workspace = ["n", "ctrl+l"]
+resize_pane_left_5 = ["shift+h", "alt+left", "ctrl+left"]
+resize_pane_down_5 = ["shift+j", "alt+down", "ctrl+down"]
+resize_pane_up_5 = ["shift+k", "alt+up", "ctrl+up"]
+resize_pane_right_5 = ["shift+l", "alt+right", "ctrl+right"]
+prefix_toggle_other_rail = []
+next_agent = []
+prefix_keybinds = []
+last_session = []
+last_workspace = []
+prev_agent = []
+prefix_jump_notif = []
+
+[keybindings.workspaces]
+switch_workspace_1 = []
+switch_workspace_2 = []
+switch_workspace_3 = []
+switch_workspace_4 = []
+switch_workspace_5 = []
+switch_workspace_6 = []
+switch_workspace_7 = []
+switch_workspace_8 = []
+switch_workspace_9 = []
+move_and_follow_1 = []
+move_and_follow_2 = []
+move_and_follow_3 = []
+move_and_follow_4 = []
+move_and_follow_5 = []
+move_and_follow_6 = []
+move_and_follow_7 = []
+move_and_follow_8 = []
+move_and_follow_9 = []
+send_to_workspace_1 = []
+send_to_workspace_2 = []
+send_to_workspace_3 = []
+send_to_workspace_4 = []
+send_to_workspace_5 = []
+send_to_workspace_6 = []
+send_to_workspace_7 = []
+send_to_workspace_8 = []
+send_to_workspace_9 = []
+
+[keybindings.window_management]
+next_agent = []
+prev_agent = []
+next_session = []
+prev_session = []
+
+[spotlight]
+enabled = false
+
+[agents]
+enabled = true
