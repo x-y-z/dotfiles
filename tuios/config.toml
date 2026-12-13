@@ -47,7 +47,8 @@ terminal_focus_right = ["l"]
 terminal_focus_down = ["j"]
 terminal_focus_up = ["k"]
 split_vertical = ["|"]
-# Listed twice on purpose: a value equal to the tuios default lets the tmux preset add `"` back.
+# Not the default list, so the tmux preset does not add ctrl+a " — only - is wanted.
+# The repeated entry is inert; it shows up in `tuios keybinds doctor`.
 split_horizontal = ["-", "-"]
 prev_workspace = ["p", "ctrl+h"]
 next_workspace = ["n", "ctrl+l"]
